@@ -1,0 +1,19 @@
+[package]
+name = "steam-cleaner"
+version = "0.1.0"
+edition = "2021"
+authors = ["Abdulrahman <abdulrahman1s@users.noreply.github.com>"]
+description = "Clean files from Steam game folders that are not present in the game's depot manifests"
+license = "MIT"
+repository = "https://github.com/abdulrahman1s/steam-cleaner"
+readme = "README.md"
+
+[dependencies]
+anyhow = "1.0"
+clap = { version = "4.5", features = ["derive"] }
+dialoguer = { version = "0.11", features = ["fuzzy-select"] }
+prost = "0.13"
+walkdir = "2.5"
+
+[dev-dependencies]
+tempfile = "3.12"
